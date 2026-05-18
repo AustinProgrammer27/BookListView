@@ -1,0 +1,18 @@
+# Visual Studio / C# build output
+bin/
+obj/
+.vs/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Cache / logs
+*.cache
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
